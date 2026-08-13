@@ -1,0 +1,14 @@
+| Role             | Color           | Hex       |
+| ---------------- | --------------- | --------- |
+| Background       | Deep Midnight   | `#0A0A0B` |
+| Surface          | Charcoal        | `#111113` |
+| Surface Elevated | Graphite        | `#18181B` |
+| Border           | Subtle Gray     | `#27272A` |
+| Primary Text     | Off White       | `#FAFAFA` |
+| Secondary Text   | Cool Gray       | `#A1A1AA` |
+| Muted Text       | Dark Gray       | `#71717A` |
+| Primary Accent   | Electric Indigo | `#6366F1` |
+| Accent Hover     | Bright Indigo   | `#818CF8` |
+| Accent Soft      | Indigo Tint     | `#312E81` |
+| Success          | Emerald         | `#10B981` |
+| Error            | Red             | `#EF4444` |

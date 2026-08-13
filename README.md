@@ -1,36 +1,144 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Gedeon Kakaira — Full-Stack Developer Portfolio
 
-## Getting Started
+A modern, responsive, and scalable developer portfolio built to showcase my projects, technical skills, experience, and approach to building web applications.
 
-First, run the development server:
+## 👨‍💻 About Me
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+I'm **Gedeon Kakaira**, a Full-Stack Developer passionate about building modern, performant, and maintainable web applications.
+
+I enjoy working across the full development stack — from designing responsive user interfaces to building robust backend systems and APIs.
+
+## 🚀 Tech Stack
+
+### Frontend
+
+- [Next.js](https://nextjs.org/)
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [shadcn/ui](https://ui.shadcn.com/)
+
+### Backend & Database
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- REST APIs
+
+### Tools & Technologies
+
+- Git & GitHub
+- VS Code
+- Figma
+- Cloudinary
+- Redis
+
+## ✨ Features
+
+- Modern and responsive design
+- Clean and scalable project structure
+- Dark-themed UI
+- Fully responsive across desktop, tablet, and mobile
+- Project showcase
+- Skills and technology overview
+- About section
+- Contact section
+- Accessible and user-friendly interface
+- Performance-focused architecture
+
+## 📁 Project Structure
+
+```text
+src/
+├── app/
+├── features/
+│   ├── hero/
+│   ├── featured/
+│   ├── projects/
+│   ├── about/
+│   ├── skills/
+│   └── contact/
+├── components/
+├── lib/
+└── styles/
+└── types/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The project follows a feature-oriented structure to keep the codebase organized, maintainable, and easy to scale.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Getting Started
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Prerequisites
 
-## Learn More
+Make sure you have installed:
 
-To learn more about Next.js, take a look at the following resources:
+- Node.js
+- npm, pnpm, yarn, or bun
+- Git
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Clone the repository
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+git clone https://github.com/gedeoncode/portfolio.git
+cd portfolio
+```
 
-## Deploy on Vercel
+### Install dependencies
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+pnpm install
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Run the development server
+
+```bash
+pnpm run dev or npm
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the portfolio.
+
+## 📜 Available Scripts
+
+```bash
+npm run dev      # Start the development server
+npm run build    # Build the application for production
+npm run start    # Start the production server
+npm run lint     # Run ESLint
+```
+
+## 🎯 Goals
+
+This portfolio is designed to:
+
+- Present my professional profile as a Full-Stack Developer
+- Showcase selected projects and technical work
+- Demonstrate my frontend and backend development skills
+- Provide an easy way for potential clients and collaborators to contact me
+- Continuously evolve as I learn and build new projects
+
+## 📌 Roadmap
+
+- [x] Initial portfolio setup
+- [x] Next.js and TypeScript configuration
+- [x] Tailwind CSS setup
+- [x] Design system and global styling
+- [ ] Hero section
+- [ ] Featured projects section
+- [ ] About section
+- [ ] Skills section
+- [ ] Contact section
+- [ ] Animations and micro-interactions
+- [ ] SEO optimization
+- [ ] Production deployment
+
+## 📬 Contact
+
+If you'd like to discuss a project, collaboration, or opportunity, feel free to reach out.
+
+**Gedeon Kakaira**  
+Full-Stack Developer
+
+## 📄 License
+
+This project is personal portfolio work. The source code is available for learning and reference, but the design, content, branding, and personal information should not be reused without permission.
