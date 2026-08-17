@@ -1,0 +1,1 @@
+export {type Project, projects } from "./projects";
